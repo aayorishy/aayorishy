@@ -19,7 +19,7 @@
 <p><em>Growing up, and slowly losing sight of myself.</em></p>
 
 <p>
-  <a href="https://ifdian.net/a/ayorishy"><img src="https://img.shields.io/badge/ifdian.net-8B5CF6?style=flat-square&labelColor=6D28D9&logo=rss&logoColor=white" height="26" alt="Blog" /></a>
+  <a href="https://ifdian.net/a/ayorishy"><img src="https://img.shields.io/badge/ifdian.net-8B5CF6?style=flat-square&labelColor=6D28D9&logo=rss&logoColor=white" height="26" alt="ifdian" /></a>
   <a href="https://ayko.cn"><img src="https://img.shields.io/badge/Blog-ayko.cn-8B5CF6?style=flat-square&labelColor=6D28D9&logo=rss&logoColor=white" height="26" alt="Blog" /></a>
   <a href="https://space.bilibili.com/205067167"><img src="https://img.shields.io/badge/Bilibili-@aayorishy-F472B6?style=flat-square&labelColor=BE185D&logo=bilibili&logoColor=white" height="26" alt="Bilibili" /></a>
   <a href="https://t.me/ayorishy"><img src="https://img.shields.io/badge/Telegram-@ayorishy-60A5FA?style=flat-square&labelColor=1D4ED8&logo=telegram&logoColor=white" height="26" alt="Telegram" /></a>
