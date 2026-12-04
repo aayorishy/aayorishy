@@ -37,7 +37,7 @@
 - 📝 I keep a small blog at **[ayko.cn](https://ayko.cn)**, mostly about the things I break and then fix.
 - 🌙 Somehow that turned into a Typecho theme, a control panel and an editor → see below.
 - ⭐ If anything here saved you five minutes, a star is the nicest tip.
-<a href="https://afdian.com/a/ayorishy">< img width="200" src="https://pic1.afdiancdn.com/static/img/welcome/button-sponsorme.png" alt=""></a >
+<a href="https://afdian.com/a/ayorishy"><img src="[./assets/projects-showcase.png](https://pic1.afdiancdn.com/static/img/welcome/button-sponsorme.png)" width="100%" alt="YUME — Typecho 主题 / MoePanel — Typecho 后台 / YumeEditor — Markdown 编辑器" /></a >
 
 ---
 
