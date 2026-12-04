@@ -31,7 +31,7 @@
 ---
 
 ## 🍥 About me
-
+- 同时也可以在爱发电找到我，我是一名创作者！我已入驻爱发电！
 - 🎓 Post-00s, allergic to studying, mildly overworked — currently trapped at home.
 - 🍥 ACG lover: **A**nime · **C**omics · **G**ames, usually all three at once.
 - 🧩 I don't really *know* a programming language — I read other people's code and glue it into something that runs.
