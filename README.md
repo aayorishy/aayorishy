@@ -37,8 +37,7 @@
 - 📝 I keep a small blog at **[ayko.cn](https://ayko.cn)**, mostly about the things I break and then fix.
 - 🌙 Somehow that turned into a Typecho theme, a control panel and an editor → see below.
 - ⭐ If anything here saved you five minutes, a star is the nicest tip.
-<a href="https://afdian.com/a/ayorishy"><img src="https://pic1.afdiancdn.com/static/img/welcome/button-sponsorme.png" width="100%"/></a >
-<iframe src="https://afdian.com/leaflet?slug=ayorishy" width="640" scrolling="no" height="200" frameborder="0"></iframe>
+<a href="https://afdian.com/a/ayorishy"><img src="https://pic1.afdiancdn.com/static/img/welcome/button-sponsorme.png" width="640" height="200"/></a >
 
 ---
 
